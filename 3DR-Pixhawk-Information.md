@@ -9,6 +9,8 @@
 
 [Ardupilot Pixhawk Overview](http://plane.ardupilot.com/wiki/common-pixhawk-overview/)
 
+[Ardupilot Forum](http://ardupilot.com/forum/viewforum.php?f=1)
+
 ##Hardware
 [PX4 Hardware GitHub Page](https://github.com/PX4/Hardware)
 
