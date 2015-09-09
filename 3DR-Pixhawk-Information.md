@@ -7,6 +7,8 @@
 
 [PX4 Starter Page](https://pixhawk.org/start)
 
+[Ardupilot Pixhawk Overview](http://plane.ardupilot.com/wiki/common-pixhawk-overview/)
+
 ##Hardware
 [PX4 Hardware GitHub Page](https://github.com/PX4/Hardware)
 
