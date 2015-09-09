@@ -3,6 +3,8 @@
 ##Writing/Discussing Software
 [Python Style Guide](http://nepalrobotics.github.io/styleguide/pyguide.html)
 
+[Vim File For Formatting](http://nepalrobotics.github.io/styleguide/google_python_style.vim)
+
 [Design Patterns Cheat Sheet](http://www.mcdonaldland.info/files/designpatterns/designpatternscard.pdf)
 
 ##Using Version Control
