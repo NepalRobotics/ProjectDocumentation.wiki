@@ -22,7 +22,7 @@ Queue containing optimized tuples of (craft state, radio data, time stamp)
 
 * Re-starts other processes on failure
 
-# Aggregator (a.k.a Messenger)
+# Aggregator
 
 ## Inputs
 
